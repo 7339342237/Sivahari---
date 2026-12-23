@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="108" fill="#090C11"/>
+  <rect x="44" y="108" width="424" height="296" rx="44" fill="#121824" stroke="#2A3342" stroke-width="14"/>
+  <path d="M98 210 A 158 158 0 0 1 414 210" fill="none" stroke="#1E293B" stroke-width="26" stroke-linecap="round"/>
+  <path d="M98 210 A 158 158 0 0 1 324 114" fill="none" stroke="#38BDF8" stroke-width="26" stroke-linecap="round"/>
+  <path d="M336 119 A 158 158 0 0 1 414 210" fill="none" stroke="#E11D48" stroke-width="26" stroke-linecap="round"/>
+  <text x="256" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="108" fill="#F8FAFC" letter-spacing="4">SP</text>
+  <text x="256" y="362" text-anchor="middle" font-family="monospace" font-weight="700" font-size="40" fill="#E11D48" letter-spacing="6">125 TFT</text>
+</svg>

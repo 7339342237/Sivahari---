@@ -20,7 +20,7 @@ This project is packaged with **Capacitor Android** (`android/` folder, package 
 3. Connect your phone to your computer with a USB cable and tap **Allow** on the USB debugging popup.
 4. In the project folder, run:
    ```bash
-   npm install
+   npm install --legacy-peer-deps
    npm run android:sync
    npm run android:open
    ```
